@@ -1,0 +1,17 @@
+.counter-Wrapper{
+    padding: 30px;
+    margin: 30px;
+}
+.red{
+    border: 2px solid red;
+}
+.green{
+    border: 2px solid green;
+}
+.blue{
+    border: 2px solid blue;
+}
+/* .button{
+    height = 50px;
+    width = 50px;
+} */
